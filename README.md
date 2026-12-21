@@ -1,8 +1,8 @@
 # Steady Compounding — predicted-stocks-race-01
 
-[![Steady Compounding on make.fun](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01)
-[![Bounty: predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01)
-[![Live race entry](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/adzinsyariif/predicted-stocks-race-01-entry/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/adzinsyariif/predicted-stocks-race-01-entry/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
 
 A deliberately boring live equities bot for the predicted.gg stock race.
 It does not try to call the market. It tries to finish the session with a
